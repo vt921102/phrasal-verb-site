@@ -62,7 +62,9 @@ p { margin: 0; }
 .hero h1 { font-size: 56px; line-height: 1.05; letter-spacing: -0.02em; max-width: 11em; }
 .lead { margin-top: 20px; max-width: 32em; color: var(--lilac); font-size: 20px; font-weight: 600; }
 .availability { margin-top: 26px; color: var(--lilac); }
-.availability strong { display: block; width: fit-content; margin-bottom: 10px; padding: 6px 14px; border-radius: 999px; background: var(--sun); color: var(--night); font-weight: 900; }
+/* Apple's "Download on the App Store" badge, unaltered, with the clear space its guidelines ask for (a quarter of its height). */
+.store-badge { display: block; width: fit-content; margin-bottom: 14px; }
+.store-badge img { display: block; width: auto; height: 56px; }
 
 /* The hero's dictionary block: one verb, its particles flying out of it like the "up" in the app icon. */
 .specimen { margin: 0; }

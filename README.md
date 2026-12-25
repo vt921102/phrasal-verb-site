@@ -15,9 +15,9 @@ The screenshots in `screens/` are web-sized copies of the English App Store scre
 
 For each new version of the app, add a card at the top of `releases.html`, with the same changes as "What's New in This Version" in App Store Connect.
 
-## When the app is live
+## App Store link
 
-The home page says "Coming soon to the App Store" in two places. Once the app is approved:
+The app is on the App Store: https://apps.apple.com/app/id6850118772 (Apple ID `6850118772`). The link has no country in it, so each visitor lands in their own country's store.
 
-1. Replace both with Apple's official "Download on the App Store" badge (from Apple's marketing resources), linked to `https://apps.apple.com/app/id<Apple ID>`.
-2. Add `<meta name="apple-itunes-app" content="app-id=<Apple ID>">` to the `<head>` of each page, so Safari on iPhone shows a banner that opens the app.
+- The home page shows Apple's "Download on the App Store" badge in two places, the hero and the closing section, both linked to the store. `app-store-badge.svg` is Apple's official artwork from its marketing resources, kept in this repo so the page loads nothing from other sites. Don't redraw or recolour it.
+- Every page has `<meta name="apple-itunes-app" content="app-id=6850118772">` in its `<head>`, so Safari on iPhone shows a banner that opens the app. Add it to any new page.
